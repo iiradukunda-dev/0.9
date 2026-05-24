@@ -1,5 +1,5 @@
 
-HOW TO RUN
+HOW TO RUN,
 
 1. Put train.csv and test.csv in same folder
 2. Install dependencies:
